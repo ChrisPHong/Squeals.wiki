@@ -5,6 +5,7 @@
 * Logged out users are directed to the home page.
 
 # 2. Hosting on Heroku
+* https://squeals.herokuapp.com/
 
 # 3. Business
 * Logged in users can CREATE their own business

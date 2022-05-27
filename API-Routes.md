@@ -4,7 +4,7 @@ Squeals uses these API Routes to get access to all the businesses around town so
 * `GET /login`
 
 ## Signup
-*`GET /signup`
+* `GET /signup`
 
 ## Business
 A logged in user may create, read, edit and delete a task from the list of all tasks without causing a refresh/redirect.

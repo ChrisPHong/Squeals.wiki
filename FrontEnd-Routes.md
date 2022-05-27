@@ -14,16 +14,16 @@
 * Delete a business
 * `DELETE /api/businesses/businessId`
 * Gets a specific business
-*`GET /api/businesses/businessId`
+* `GET /api/businesses/businessId`
 
 # Reviews
 * Get all of the reviews
-** GET /api/reviews
+* `GET /api/reviews`
 * Create a new review
-** POST /api/review
+* `POST /api/review`
 * Updates a review
-** PUT /api/reviews/reviewId
+* `PUT /api/reviews/reviewId`
 * Delete a review
-** DELETE /api/reviews/reviewId
+* `DELETE /api/reviews/reviewId`
 * Gets a specific review
-** GET /api/reviews/reviewId
+* `GET /api/reviews/reviewId`

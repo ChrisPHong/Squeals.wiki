@@ -27,3 +27,9 @@
 * `DELETE /api/reviews/reviewId`
 * Gets a specific review
 * `GET /api/reviews/reviewId`
+
+# Likes
+* Create a like
+* `POST /api/like`
+* Delete a like
+* `DELETE /api/like`

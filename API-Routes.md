@@ -12,7 +12,7 @@ A logged in user may create, read, edit and delete a task from the list of all t
 * `POST /businesses`
 * `GET /businesses/businessId`
 * `PUT /businesses/businessId`
-* `DELETE /businesses/:businessId`
+* `DELETE /businesses/businessId`
  
 ## Reviews
 A logged in user may create, read, edit and delete a review that they own.

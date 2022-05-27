@@ -1,4 +1,5 @@
 * A visual representation of Squeal's database.
 
 
-![yelpDatabaseSoloProject](https://user-images.githubusercontent.com/98856057/170602583-a4aed120-a4c5-4c2c-875d-b520293f6c53.png)
+![Squeals](https://user-images.githubusercontent.com/98856057/170742668-216758ae-5bfd-47ad-be36-856f684ed576.png)
+

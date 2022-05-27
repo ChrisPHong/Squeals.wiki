@@ -1,20 +1,20 @@
 # Login
-* GET /login
+* `GET /login`
 
 # Signup
-* GET /signup
+* `GET /signup`
 
 # Businesses
 * Get all of the businesses
-** GET /api/businesses
+* `GET /api/businesses`
 * Create a new business
-** POST /api/businesses
+* `POST /api/businesses`
 * Update a business
-** PUT /api/businesses/businessId
+* `PUT /api/businesses/businessId`
 * Delete a business
-** DELETE /api/businesses/businessId
+* `DELETE /api/businesses/businessId`
 * Gets a specific business
-** GET /api/businesses/businessId
+*`GET /api/businesses/businessId`
 
 # Reviews
 * Get all of the reviews

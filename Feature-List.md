@@ -1,4 +1,4 @@
-# 1. New account creation, log in, log out, and guest/demo login
+# 1. Creating a User and a demo User
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Logged in users are directed to their profile page which displays their tasks.

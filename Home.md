@@ -1,1 +1,1 @@
-Welcome to the Squeal wiki!
+Welcome to the Squeals! Trying to find the right business for you? Well squeal with delight because we got it for you! Squeals is a web app that allows you to find what you need and how to get there! And not only that! We provide business owners to showcase their own business so that users of our app can hear about you! Leave a great review of your wonderful experience, or even leave a bad review to scare other customers away! Capitalism at its best! 
